@@ -1,0 +1,50 @@
+{
+  "model": "Random Forest",
+  "high_cut": 0.6618131070809724,
+  "medium_cut": 0.4101224767287894,
+  "test": {
+    "Accuracy": 0.9151,
+    "Precision": 0.20916666666666667,
+    "Recall": 0.251,
+    "F1": 0.22818181818181818,
+    "ROC_AUC": 0.7308261052631579,
+    "PR_AUC": 0.18098252055564915
+  },
+  "confusion_matrix": [
+    [
+      18051,
+      949
+    ],
+    [
+      749,
+      251
+    ]
+  ],
+  "bands": {
+    "High Risk": {
+      "count": 1200,
+      "sum": 251,
+      "mean": 0.20916666666666667
+    },
+    "Low Risk": {
+      "count": 11871,
+      "sum": 275,
+      "mean": 0.023165697919299132
+    },
+    "Medium Risk": {
+      "count": 6929,
+      "sum": 474,
+      "mean": 0.06840813970269881
+    }
+  },
+  "importance": {
+    "account_tenure_months": 0.040544425751916954,
+    "friction_count": 0.03385149767189029,
+    "risk_segment": 0.028407317335906353,
+    "failed_payments_6m": 0.02199658351100902,
+    "days_since_last_login": 0.010511372344434078,
+    "auto_save_enabled": 0.0033151873903495164,
+    "support_tickets_6m": 0.0019258281485236006,
+    "monthly_transactions": 0.0012543121099544085
+  }
+}
