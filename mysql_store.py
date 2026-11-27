@@ -7,7 +7,7 @@ import pandas as pd
 
 DB = "fintech_churn"
 user = input("MySQL user [root]: ") or "root"
-password = input("MySQL password: ")getpass("MySQL password: ")
+password = getpass("MySQL password: ")
 conn = mysql.connector.connect(host="localhost", user=user, password=password)
 cur = conn.cursor()
 cur.execute(f"CREATE DATABASE IF NOT EXISTS {DB}")
